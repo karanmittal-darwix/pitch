@@ -434,28 +434,32 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Darwix from "/Darwix.png";
+import SalesAgent from "/SalesAgent.mp4";
+import live from "/live.mp4";
+import sherpa from "/sherpa.mp4";
+import nova from "/nova.mp4";
 
 const videos = [
   {
-    url: "https://www.w3schools.com/html/mov_bbb.mp4",
+    url: live,
     tag: "LIVE GUIDANCE",
     title: "Real-Time Agent Assist",
     desc: "Live guidance, rebuttals, nudges and compliance support"
   },
   {
-    url: "https://www.w3schools.com/html/movie.mp4",
+    url: sherpa,
     tag: "IN-PERSON SALES ASSIST",
     title: "Sherpa AI",
     desc: "AI guidance during physical interactions"
   },
   {
-    url: "https://www.w3schools.com/html/mov_bbb.mp4",
+    url: "nova.mp4",
     tag: "ON-GROUND",
     title: "Nova AI",
     desc: "Field Intelligence Assist - mobile-first operational intelligence"
   },
   {
-    url: "https://www.w3schools.com/html/movie.mp4",
+    url: SalesAgent,
     tag: "AUTONOMOUS VOICE",
     title: "Voice Automation",
     desc: "Human-like AI conversations at scale"
@@ -583,7 +587,7 @@ export default function VideoGrid() {
               style={{
                 display: "flex",
                 flexDirection: "column",
-                height: 220, // Total Height
+                height: 285, // Total Height
                 cursor: "pointer",
                 borderRadius: 12,
                 overflow: "hidden",
@@ -678,7 +682,7 @@ export default function VideoGrid() {
                 onEnded={handleEnded}
                 style={{
                   width: "70%",
-                  maxHeight: "70vh",
+                  height: "80vh",
                   borderRadius: 16,
                   boxShadow: "0 20px 50px rgba(0,0,0,0.6)"
                 }}
