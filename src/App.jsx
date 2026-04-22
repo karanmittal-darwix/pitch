@@ -436,27 +436,28 @@ import { motion, AnimatePresence } from "framer-motion";
 import Darwix from "/Darwix.png";
 import SalesAgent from "/SalesAgent.mp4";
 import live from "/live.mp4";
-import sherpa from "/sherpa.mp4";
 import nova from "/nova.mp4";
+import newsherpa from "/newSherpa.mp4";
 
 const videos = [
+  
   {
-    url: live,
-    tag: "LIVE GUIDANCE",
-    title: "Real-Time Agent Assist",
-    desc: "Live guidance, rebuttals, nudges and compliance support"
-  },
-  {
-    url: sherpa,
+    url: newsherpa,
     tag: "IN-PERSON SALES ASSIST",
     title: "Sherpa AI",
     desc: "AI guidance during physical interactions"
   },
   {
-    url: "nova.mp4",
+    url: nova,
     tag: "ON-GROUND",
     title: "Nova AI",
     desc: "Field Intelligence Assist - mobile-first operational intelligence"
+  },
+  {
+    url: live,
+    tag: "LIVE GUIDANCE",
+    title: "Real-Time Agent Assist",
+    desc: "Live guidance, rebuttals, nudges and compliance support"
   },
   {
     url: SalesAgent,
